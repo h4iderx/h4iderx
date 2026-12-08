@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Haider Ali 👋
 
-<!--
-**h4iderx/h4iderx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Information Security Graduate | Entry-Level Penetration Tester & SOC Analyst (L1)**  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Core Technical Focus
+- **Offensive Security & Web Testing:** Nmap, Burp Suite, ffuf, SQLMap, OWASP Top 10, Metasploit, LinPEAS/WinPEAS
+- **Active Directory & Pivoting:** BloodHound, Impacket, NetExec, Kerbrute, Responder, Evil-WinRM, Ligolo-ng, Chisel
+- **SOC & Traffic Analysis:** SIEM Alert Triage, Log Correlation, Phishing & Email Header Analysis, Wireshark
+- **Systems & Scripting:** Linux, Windows Server & Active Directory, Python, PowerShell, Bash
+
+---
+
+### Highlights & Verification
+- 🏆 **1st Place** — NTG Hacktivate COMEX 2023 CTF Competition (Oman)
+- 📄 **Co-Author** — *Blockchain Technology in Higher Education: Opportunities, Applications, and Network Security Challenges* ([Springer](https://link.springer.com/chapter/10.1007/978-981-96-2182-8_40))
+- 🎯 **Labs & Profiles:** [Hack The Box](https://app.hackthebox.com/public/users/525457) · [TryHackMe](https://tryhackme.com/p/BaigSahab) · [LinkedIn](https://www.linkedin.com/in/haider-ali-baig/)
